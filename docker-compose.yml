@@ -1,0 +1,13 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  gerenciador-lista:
+    build: . 
+    
+    
+    stdin_open: true 
+    tty: true 
+    
+    # Define o nome do container
+    container_name: lista-interativa do jukemura
